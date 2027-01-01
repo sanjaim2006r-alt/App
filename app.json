@@ -28,7 +28,7 @@
     },
     "web": {
       "favicon": "./assets/favicon.png",
-      "output": "static"
+      "output": "single"
     },
     "experiments": {
       "baseUrl": "/App"
