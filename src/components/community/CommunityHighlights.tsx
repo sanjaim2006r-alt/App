@@ -95,7 +95,7 @@ const styles = StyleSheet.create({
   },
   item: {
     alignItems: 'center',
-    width: 64,
+    width: 72,
   },
   createCircle: {
     width: 56,

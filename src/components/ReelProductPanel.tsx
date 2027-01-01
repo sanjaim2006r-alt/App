@@ -57,7 +57,7 @@ export const ReelProductPanel: React.FC<ReelProductPanelProps> = ({
         <View style={styles.details}>
           <View style={styles.titleRow}>
             <ShoppingBag size={13} color={Colors.coral} strokeWidth={2.3} />
-            <Text style={styles.name} numberOfLines={1}>
+            <Text style={styles.name} numberOfLines={2}>
               {product.name}
             </Text>
           </View>
@@ -72,7 +72,7 @@ export const ReelProductPanel: React.FC<ReelProductPanelProps> = ({
         accessibilityLabel={`View product ${product.name}`}
       >
         <Text style={styles.ctaText}>View Product</Text>
-        <ArrowRight size={13} color={Colors.white} strokeWidth={2.6} />
+        <ArrowRight size={12.5} color={Colors.white} strokeWidth={2.6} />
       </Pressable>
     </Animated.View>
   );
@@ -85,7 +85,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255, 255, 255, 0.96)',
     borderRadius: 18,
     padding: 9,
-    gap: 10,
+    gap: 8,
     borderWidth: 1,
     borderColor: 'rgba(255, 255, 255, 0.85)',
     ...Platform.select({
@@ -105,7 +105,7 @@ const styles = StyleSheet.create({
     flex: 1,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
+    gap: 9,
   },
   thumb: {
     width: 48,
@@ -120,17 +120,18 @@ const styles = StyleSheet.create({
   titleRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 5,
+    gap: 4,
   },
   name: {
     flex: 1,
     fontFamily: FontFamily.bold,
-    fontSize: 12.8,
+    fontSize: 12.2,
+    lineHeight: 15.5,
     color: Colors.dark,
   },
   price: {
     fontFamily: FontFamily.extraBold,
-    fontSize: 15,
+    fontSize: 14.5,
     color: Colors.dark,
     marginTop: 2,
   },
@@ -139,8 +140,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 4,
     backgroundColor: Colors.coral,
-    paddingHorizontal: 13,
-    paddingVertical: 10,
+    paddingHorizontal: 11,
+    paddingVertical: 9.5,
     borderRadius: Radii.pill,
   },
   ctaPressed: {
@@ -148,7 +149,7 @@ const styles = StyleSheet.create({
   },
   ctaText: {
     fontFamily: FontFamily.bold,
-    fontSize: 12,
+    fontSize: 11.6,
     color: Colors.white,
   },
 });

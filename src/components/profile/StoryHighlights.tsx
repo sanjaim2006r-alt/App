@@ -78,7 +78,7 @@ const styles = StyleSheet.create({
   },
   item: {
     alignItems: 'center',
-    width: 62,
+    width: 70,
   },
   newCircle: {
     width: 58,
