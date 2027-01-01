@@ -1,0 +1,78 @@
+import type { CountryOption } from '../types/auth';
+
+export const COUNTRIES: CountryOption[] = [
+  {
+    iso2: 'IN',
+    name: 'India',
+    dialCode: '+91',
+    flag: '🇮🇳',
+    minLength: 10,
+    maxLength: 10,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'US',
+    name: 'United States',
+    dialCode: '+1',
+    flag: '🇺🇸',
+    minLength: 10,
+    maxLength: 10,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'GB',
+    name: 'United Kingdom',
+    dialCode: '+44',
+    flag: '🇬🇧',
+    minLength: 10,
+    maxLength: 10,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'AE',
+    name: 'United Arab Emirates',
+    dialCode: '+971',
+    flag: '🇦🇪',
+    minLength: 9,
+    maxLength: 9,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'SG',
+    name: 'Singapore',
+    dialCode: '+65',
+    flag: '🇸🇬',
+    minLength: 8,
+    maxLength: 8,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'AU',
+    name: 'Australia',
+    dialCode: '+61',
+    flag: '🇦🇺',
+    minLength: 9,
+    maxLength: 9,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'CA',
+    name: 'Canada',
+    dialCode: '+1',
+    flag: '🇨🇦',
+    minLength: 10,
+    maxLength: 10,
+    placeholder: 'Enter mobile number',
+  },
+  {
+    iso2: 'DE',
+    name: 'Germany',
+    dialCode: '+49',
+    flag: '🇩🇪',
+    minLength: 10,
+    maxLength: 11,
+    placeholder: 'Enter mobile number',
+  },
+];
+
+export const DEFAULT_COUNTRY: CountryOption = COUNTRIES[0];
